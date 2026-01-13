@@ -1,0 +1,20 @@
+.manager-bookings {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.manager-bookings table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.manager-bookings th, .manager-bookings td {
+  padding: 1rem;
+  border: 1px solid #eee;
+  text-align: left;
+}
+.manager-bookings th {
+  background: #f5f5f5;
+}
